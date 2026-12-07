@@ -1,4 +1,4 @@
-<?ph
+<?php
 $title = 'Contact'; $page = 'contact';
 
 // ===== EDIT YOUR CONTACT DETAILS HERE =====
